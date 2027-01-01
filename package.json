@@ -1,0 +1,14 @@
+{
+  "name": "neekverify",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "express": "^5.1.0",
+    "better-sqlite3": "^11.10.0",
+    "dotenv": "^16.4.7"
+  }
+}
